@@ -1,7 +1,7 @@
 # Buzz
 
 ## Official Buzz docs:
-http://the.swarming.buzz/wiki/doku.php
+[http://the.swarming.buzz/wiki/doku.php](http://the.swarming.buzz/wiki/doku.php)
 
 ## Installation guide:
 1. Install argos3:
