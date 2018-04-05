@@ -7,6 +7,9 @@ https://github.com/ilpincy/argos3
 2. Install buzz:
 https://github.com/MISTLab/Buzz
 
+## Quick start:
+http://the.swarming.buzz/wiki/doku.php?id=buzz_argos
+
 ## Run project:
 1. Compile source code:
 ```bash
@@ -17,6 +20,3 @@ $ bzzc script.bzz
 ```bash
 $ argos3 -c example.argos
 ```
-
-## Quick start:
-http://the.swarming.buzz/wiki/doku.php?id=buzz_argos
