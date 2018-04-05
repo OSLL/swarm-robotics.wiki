@@ -9,8 +9,10 @@ https://github.com/ilpincy/argos3
 2. Install buzz:
 https://github.com/MISTLab/Buzz
 3. Compile source code:
-`    $ cd buzz
-    $ bzzc script.bzz`
+```
+$ cd buzz
+$ bzzc script.bzz
+```
 4. Run argos3 experiment:
 `argos3 -c example.argos`
 
