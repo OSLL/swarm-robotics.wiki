@@ -14,7 +14,7 @@ $ cd buzz
 $ bzzc script.bzz
 ```
 4. Run argos3 experiment:
-`bash $ argos3 -c example.argos`
+`$ argos3 -c example.argos`
 
 ## Quick start:
 http://the.swarming.buzz/wiki/doku.php?id=buzz_argos
