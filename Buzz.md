@@ -9,7 +9,7 @@ https://github.com/ilpincy/argos3
 2. Install buzz:
 https://github.com/MISTLab/Buzz
 3. Compile source code:
-```
+```bash
 $ cd buzz
 $ bzzc script.bzz
 ```
