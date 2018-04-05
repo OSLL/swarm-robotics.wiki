@@ -1,5 +1,3 @@
-# Buzz
-
 ## Official Buzz docs:
 http://the.swarming.buzz/wiki/doku.php
 
